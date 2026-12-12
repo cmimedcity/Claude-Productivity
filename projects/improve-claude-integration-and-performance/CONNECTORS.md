@@ -35,3 +35,10 @@ Several plugins duplicate the connectors above, for example the Gmail and Google
 - Reconnect **Notion** and **Cloudflare** in claude.ai → Settings → Connectors.
 - Remove **Coupler.io, Omni Analytics, Manufact, Intuit Accountant Suite** in the same place. They're unused.
 - **QuickBooks connector retires Jan 2027.** Before then, switch to the new Intuit QuickBooks connector or plugin.
+
+## Update: plugin cleanup and reconnect (2026-12-12, later)
+- The user removed these plugins on claude.ai: sales, legal, finance, design, engineering, product-management, operations, monday-com, monday-crm, databricks, imessage, claude-code-setup.
+- Still installed: QuickBooks, small-business, marketing, productivity, pdf-viewer, golf-sponsor-report-update, skill-creator, superpowers, unreal-engine, cowork-plugin-management.
+- Removing the plugins also dropped the Gmail, Calendar and Drive connectors. The user reconnected them from the phone, because the QR passkey prompt on desktop never confirmed. Read-only checks pass for all three.
+- The deny list was rebuilt for the plugins that remain: 46 entries, 52 → 6 plugin servers, 0 failing.
+- **QuickBooks now goes through the QuickBooks plugin.** The old connector disconnected and was retiring anyway. `mcp.quickbooks.intuit.com` was added to the cloud environment's allowed hosts, and the plugin shows as Connected.

@@ -12,7 +12,7 @@
 
 ## 2. Connector health
 - [ ] Re-authorize Notion and Cloudflare; remove Coupler.io, Omni, Manufact, Accountant Suite (user, in claude.ai)
-- [ ] Migrate off retiring QuickBooks connector before Jan 2027
+- [x] Migrate to QuickBooks plugin (host allowed, connected)
 - [x] Disable failing plugin connectors via `deniedMcpServers` (90 → 23 servers, 0 failing)
 - [x] Drop BigQuery plugin connector (denied)
 - [x] Smoke-test kept connectors (Gmail, Calendar, Drive, Lucid, QuickBooks OK) — see CONNECTORS.md

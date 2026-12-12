@@ -27,21 +27,6 @@
       "serverUrl": "https://api.clay.com/v3/mcp"
     },
     {
-      "serverUrl": "https://api.fireflies.ai/mcp"
-    },
-    {
-      "serverUrl": "https://api.githubcopilot.com/mcp/"
-    },
-    {
-      "serverUrl": "https://api.outreach.io/mcp/"
-    },
-    {
-      "serverUrl": "https://api.salesforce.com/platform/mcp/v1/platform/headless-360"
-    },
-    {
-      "serverUrl": "https://app.pendo.io/mcp/v0/shttp"
-    },
-    {
       "serverUrl": "https://business-api.tiktok.com/open_mcp/tt-ads-mcp-layer-anthropic"
     },
     {
@@ -55,9 +40,6 @@
     },
     {
       "serverUrl": "https://claude-zohoprojects.zohomcp.com/mcp/message"
-    },
-    {
-      "serverUrl": "https://mcp-server.egnyte.com/mcp"
     },
     {
       "serverUrl": "https://mcp.airwallex.com/mcp"
@@ -81,25 +63,10 @@
       "serverUrl": "https://mcp.atlassian.com/v2/mcp"
     },
     {
-      "serverUrl": "https://mcp.box.com"
-    },
-    {
-      "serverUrl": "https://mcp.calendly.com/"
-    },
-    {
       "serverUrl": "https://mcp.canva.com/mcp"
     },
     {
       "serverUrl": "https://mcp.clickup.com/mcp"
-    },
-    {
-      "serverUrl": "https://mcp.close.com/mcp"
-    },
-    {
-      "serverUrl": "https://mcp.crunchbase.com/"
-    },
-    {
-      "serverUrl": "https://mcp.datadoghq.com/api/unstable/mcp-server/mcp"
     },
     {
       "serverUrl": "https://mcp.docusign.com/mcp"
@@ -114,13 +81,7 @@
       "serverUrl": "https://mcp.figma.com/mcp"
     },
     {
-      "serverUrl": "https://mcp.gong.io/mcp"
-    },
-    {
       "serverUrl": "https://mcp.hubspot.com/anthropic"
-    },
-    {
-      "serverUrl": "https://mcp.intercom.com/mcp"
     },
     {
       "serverUrl": "https://mcp.klaviyo.com/mcp"
@@ -132,9 +93,6 @@
       "serverUrl": "https://mcp.linear.app/mcp"
     },
     {
-      "serverUrl": "https://mcp.lusha.com/mcp/claude"
-    },
-    {
       "serverUrl": "https://mcp.monday.com/mcp"
     },
     {
@@ -144,25 +102,13 @@
       "serverUrl": "https://mcp.notion.com/mcp"
     },
     {
-      "serverUrl": "https://mcp.otter.ai/mcp"
-    },
-    {
-      "serverUrl": "https://mcp.pagerduty.com/mcp"
-    },
-    {
       "serverUrl": "https://mcp.paypal.com/mcp"
-    },
-    {
-      "serverUrl": "https://mcp.quickbooks.intuit.com/mcp/smb"
     },
     {
       "serverUrl": "https://mcp.ramp.com/mcp"
     },
     {
       "serverUrl": "https://mcp.similarweb.com"
-    },
-    {
-      "serverUrl": "https://mcp.similarweb.com/mcp"
     },
     {
       "serverUrl": "https://mcp.slack.com/mcp"
@@ -192,12 +138,6 @@
       "serverUrl": "https://mcp.zoom.us/mcp/zoom/streamable"
     },
     {
-      "serverUrl": "https://mcp.zoominfo.com/mcp"
-    },
-    {
-      "serverUrl": "https://microsoft365.mcp.claude.com/mcp"
-    },
-    {
       "serverUrl": "https://setup.shopify.com/mcp"
     },
     {
@@ -211,9 +151,6 @@
     },
     {
       "serverName": "plugin:small-business:google-drive"
-    },
-    {
-      "serverName": "plugin:finance:bigquery"
     }
   ]
 }
