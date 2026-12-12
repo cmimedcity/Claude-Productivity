@@ -3,3 +3,4 @@
 | Date | Decision | Reason |
 |------|----------|--------|
 | 2026-12-12 | Track project as a folder in this repo | Versioned, reviewable, next to the config it changes |
+| 2026-12-12 | Guard risky MCP tools with a PreToolUse hook returning `ask` (pattern-based, fails closed) | Pattern match covers new tools automatically; a prompt can't be talked past by injected content |
