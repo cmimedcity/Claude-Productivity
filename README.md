@@ -9,6 +9,10 @@ A personal productivity workspace powered by Claude. This repository serves as t
 - **Notion** - Search, create, and update pages and databases
 - **GitHub** - Manage repositories, issues, and pull requests
 
+## Projects
+
+- [Improve Claude Integration and Performance](projects/improve-claude-integration-and-performance/README.md)
+
 ## Getting Started
 
 Open this repository in Claude Desktop to start using the productivity workspace.
