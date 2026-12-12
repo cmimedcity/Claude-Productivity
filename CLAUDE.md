@@ -4,13 +4,13 @@ This is a productivity workspace. Claude has access to these integrations via MC
 
 - **Google Calendar** (`mcp__Google_Calendar__*`) - Manage events and find free time
 - **Gmail** (`mcp__Gmail__*`) - Search, read, and draft emails
-- **Google Drive** (`mcp__Google_Drive__*`) - Search and read files
-- **Notion** (`mcp__Notion__*`) - Pages and databases (needs re-authorization if calls fail)
+- **Google Drive** (`mcp__Google_Drive__*`) - Search and read files (also Docs, Sheets, Slides connectors)
+- **QuickBooks** (QuickBooks plugin) - Bookkeeping, invoices, reports
 - **GitHub** (`gh api` in cloud sessions) - Repositories, issues, and pull requests
 
 ## Guidelines
 
-- Schedule questions → Google Calendar; email → Gmail; notes/docs → Notion or Drive; code/repos → GitHub
+- Schedule questions → Google Calendar; email → Gmail; notes/docs → Google Drive; code/repos → GitHub
 - Be concise and actionable
 - Never share integration data externally
 

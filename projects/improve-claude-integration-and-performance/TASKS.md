@@ -11,7 +11,7 @@
 - [ ] Enable 2FA / review active sessions on Google, GitHub, Notion, QuickBooks
 
 ## 2. Connector health
-- [ ] Re-authorize Notion and Cloudflare; remove Coupler.io, Omni, Manufact, Accountant Suite (user, in claude.ai)
+- [x] Notion dropped (unused). [ ] Reconnect Cloudflare; remove Coupler.io, Omni, Manufact, Accountant Suite (user, in claude.ai)
 - [x] Migrate to QuickBooks plugin (host allowed, connected)
 - [x] Disable failing plugin connectors via `deniedMcpServers` (90 → 23 servers, 0 failing)
 - [x] Drop BigQuery plugin connector (denied)
