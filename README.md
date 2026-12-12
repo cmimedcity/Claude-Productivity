@@ -6,8 +6,13 @@ A personal productivity workspace powered by Claude. This repository serves as t
 
 - **Google Calendar** - View, create, and manage calendar events
 - **Gmail** - Search, read, and draft emails
-- **Notion** - Search, create, and update pages and databases
+- **Google Drive** - Search and read files
+- **QuickBooks** - Bookkeeping, invoices, and reports
 - **GitHub** - Manage repositories, issues, and pull requests
+
+## Projects
+
+- [Improve Claude Integration and Performance](projects/improve-claude-integration-and-performance/README.md)
 
 ## Getting Started
 
