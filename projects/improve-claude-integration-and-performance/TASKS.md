@@ -24,7 +24,7 @@
 - [ ] Remove guidance for integrations that are dropped
 
 ## 4. Fewer prompts / faster runs
-- [ ] Create `.claude/settings.json` with allowlist for read-only commands and read-only MCP tools
+- [x] Allowlist 68 read-only MCP tools + `git status`, `ls` in `.claude/settings.json` (independently audited)
 - [ ] Add environment setup script if dependencies are ever needed
 - [ ] Disable unused plugins (measure startup before/after)
 

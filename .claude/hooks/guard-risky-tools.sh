@@ -15,7 +15,7 @@ if [ -z "$names" ]; then
   names=$(printf '%s' "$input" | grep -o '"tool_name"[[:space:]]*:[[:space:]]*"[^"\\]*' | sed 's/.*"//')
 fi
 
-write='(send|forward|reply|share|trash|delete|remove|spam|void|reclassify|close_books|deactivate|categorize|undo|upload|_link$|(^|_)set_|reconciliation_(begin|finish|cancel)|bank_feed_(sync|review)|(^|_)label_|unlabel|respond_to_event|create|update|copy|(^|_)add_|submit|prepare|(^|_)post_|import|request_access|collaborators|operate|duplicate|(^|_)save_|assign|(^|_)apply_|publish|onboard)'
+write='(send|forward|reply|append|clear|insert|run_script|execute|(^|_)share(_|$)|trash|delete|remove|spam|void|reclassify|close_books|deactivate|categorize|undo|upload|_link$|(^|_)set_|reconciliation_(begin|finish|cancel)|bank_feed_(sync|review)|(^|_)label_|unlabel|respond_to_event|create|update|copy|(^|_)add_|submit|prepare|(^|_)post_|import|request_access|collaborators|operate|duplicate|(^|_)save_|assign|(^|_)apply_|publish|onboard)'
 money='(bill|invoice|payroll|payment|estimate|loan|lending)'
 read='(_get_|^get_|_list_|^list_|search|read_|fetch|preview|download|_text$|check_status|metadata)'
 
