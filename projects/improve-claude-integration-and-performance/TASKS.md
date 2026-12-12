@@ -11,10 +11,11 @@
 - [ ] Enable 2FA / review active sessions on Google, GitHub, Notion, QuickBooks
 
 ## 2. Connector health
-- [ ] Re-authorize Notion and Datadog in claude.ai connector settings
-- [ ] Decide which failing plugin connectors are needed; allow their hosts or remove the plugins
-- [ ] Fix or drop BigQuery plugin (auth registration error)
-- [ ] Smoke-test each kept connector with one read call and record results
+- [ ] Re-authorize Notion and Cloudflare; remove Coupler.io, Omni, Manufact, Accountant Suite (user, in claude.ai)
+- [ ] Migrate off retiring QuickBooks connector before Jan 2027
+- [x] Disable failing plugin connectors via `deniedMcpServers` (90 → 23 servers, 0 failing)
+- [x] Drop BigQuery plugin connector (denied)
+- [x] Smoke-test kept connectors (Gmail, Calendar, Drive, Lucid, QuickBooks OK) — see CONNECTORS.md
 
 ## 3. CLAUDE.md / instructions
 - [x] Replace wrong tool prefixes with actual names
